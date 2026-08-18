@@ -6,23 +6,12 @@
   }
   
   body {
-    @apply antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 }
 
-@layer components {
-  .section-title {
-    @apply text-4xl md:text-5xl font-black mb-4;
-  }
-  
-  .section-subtitle {
-    @apply text-red-600 font-semibold text-sm md:text-base uppercase tracking-wider;
-  }
-  
-  .gradient-btn {
-    @apply bg-gradient-to-r from-red-600 to-orange-500 text-white px-6 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105;
-  }
-}
+
 
 @layer utilities {
   .text-shadow {
