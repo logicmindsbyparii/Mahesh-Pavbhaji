@@ -204,8 +204,7 @@ const About = () => {
                 <motion.div 
                   key={index} 
                   className="stat-item"
-                  whileHover={{ y: -5 }}
-                  transition={{ type: "spring", stiffness: 400 }}
+                  whileHover={{ y: -5, transition: { type: "spring", stiffness: 400 } }}
                   initial={{ opacity: 0, y: 15 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -314,9 +313,9 @@ const About = () => {
                 whileHover={{ 
                   y: -8, 
                   scale: 1.03,
-                  boxShadow: "0 20px 30px rgba(0,0,0,0.15)"
+                  boxShadow: "0 20px 30px rgba(0,0,0,0.15)",
+                  transition: { type: "spring", stiffness: 400 }
                 }}
-                transition={{ type: "spring", stiffness: 400 }}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
