@@ -1,10 +1,8 @@
 import { motion } from "framer-motion";
-import { FaFilm, FaBookOpen } from "react-icons/fa";
 import "./Menu.css";
 
-// Import the videos from assets
-import cinematicVideo from "../../assets/Website_menu_animated_video_1080p_202608171244.mp4";
-import interactiveVideo from "../../assets/Requesting_website_animated_menu…_1080p_202608171240.mp4";
+import menu1 from "../../assets/menu/menu_01.jpg.jpeg";
+import menu2 from "../../assets/menu/menu_02.jpg.jpeg";
 
 const Menu = () => {
   return (
@@ -19,23 +17,16 @@ const Menu = () => {
             <span className="gradient-text">Signature Menu</span>
           </h2>
           <p className="menu-description">
-            Experience our famous delicacies through a visual showcase
+            Experience our famous delicacies
           </p>
         </div>
 
-        {/* Interactive Flip First */}
-        <div className="video-section-title">
-          <FaBookOpen className="title-icon" /> Interactive Flip
-        </div>
         <div className="menu-player-wrapper">
-          <div className="video-container">
-            <motion.video
-              src={interactiveVideo}
-              className="menu-video"
-              autoPlay
-              loop
-              muted
-              playsInline
+          <div className="image-container">
+            <motion.img
+              src={menu1}
+              alt="Menu Page 1"
+              className="menu-image"
               onClick={(e) => e.target.requestFullscreen && e.target.requestFullscreen()}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -45,19 +36,12 @@ const Menu = () => {
           </div>
         </div>
 
-        {/* Cinematic Showcase Second */}
-        <div className="video-section-title" style={{ marginTop: '5rem' }}>
-          <FaFilm className="title-icon" /> Cinematic Showcase
-        </div>
-        <div className="menu-player-wrapper">
-          <div className="video-container">
-            <motion.video
-              src={cinematicVideo}
-              className="menu-video"
-              autoPlay
-              loop
-              muted
-              playsInline
+        <div className="menu-player-wrapper" style={{ marginTop: '2rem' }}>
+          <div className="image-container">
+            <motion.img
+              src={menu2}
+              alt="Menu Page 2"
+              className="menu-image"
               onClick={(e) => e.target.requestFullscreen && e.target.requestFullscreen()}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
