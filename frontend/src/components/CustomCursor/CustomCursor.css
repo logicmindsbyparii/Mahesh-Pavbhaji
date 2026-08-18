@@ -1,0 +1,37 @@
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Hide cursor by default on touch devices */
+  display: none;
+}
+
+@media (pointer: fine) {
+  .custom-cursor {
+    display: flex;
+  }
+}
+
+.cursor-text {
+  color: white;
+  font-size: 1rem;
+  font-weight: 800;
+  pointer-events: none;
+}
+
+/* We should hide the default cursor on the body when fine pointer is active */
+@media (pointer: fine) {
+  body {
+    cursor: none;
+  }
+  
+  a, button, .menu-item-card {
+    cursor: none !important;
+  }
+}
