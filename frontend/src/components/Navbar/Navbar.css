@@ -146,9 +146,15 @@ body {
 }
 
 .top-bar-right {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
 }
 
 .top-bar-info {

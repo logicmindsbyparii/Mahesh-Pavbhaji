@@ -10,7 +10,7 @@ const About = () => {
     {
       year: "1976",
       title: "Humble Beginnings",
-      desc: "Mahesh Agarwal begins with a humble pav bhaji cart in front of the swimming pool with a passion for serving delicious, honest food.",
+      desc: "Sh.Mahesh Agarwal begins with a humble pav bhaji cart in front of the swimming pool with a passion for serving delicious, honest food.",
     },
     {
       year: "1995",
@@ -30,7 +30,7 @@ const About = () => {
     {
       year: "Today",
       title: "Carrying the Legacy",
-      desc: "Second and third generations carry forward the legacy. Vishal, Ravi, and Yogesh Agarwal lead the brand as co-founders.",
+      desc: "Vishal, Ravi, and Yogesh Agarwal lead the brand as co-founders, representing the second and third generations carrying forward the legacy.",
     }
   ];
 
@@ -285,7 +285,7 @@ const About = () => {
                 At Mahesh Pav Bhaji, we believe food is not just about filling a plate — it’s about creating memories.
               </p>
               <p className="legacy-paragraph">
-                From a roadside cart to multiple locations, from one generation to the next, our journey has always been powered by the love of our customers.
+                From a cart to multiple restaurants, from one generation to the next, our journey has always been powered by the love of our customers.
               </p>
               <p className="legacy-paragraph">
                 We continue to serve every plate with the same passion, warmth and dedication that started it all in 1976.

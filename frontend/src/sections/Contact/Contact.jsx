@@ -187,7 +187,6 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   className="form-input"
-                  placeholder="John Doe"
                 />
               </div>
 
