@@ -27,7 +27,7 @@ const Footer = () => {
   const contactInfo = [
     { icon: <FaMapMarkerAlt />, text: "Shop No. 36, Four Point Complex, VIP Road, Vesu, Surat - 395007" },
     { icon: <FaPhoneAlt />, text: "+91 98251 12831" },
-    { icon: <FaWhatsapp />, text: "+91 97730 05851" },
+    { icon: <FaWhatsapp />, text: "+91 98251 12831" },
     { icon: <FaEnvelope />, text: "hello@maheshpavbhaji.com" },
     { icon: <FaClock />, text: "11:00 AM - 11:00 PM (Daily)" },
   ];

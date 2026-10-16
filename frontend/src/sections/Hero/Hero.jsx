@@ -185,7 +185,7 @@ const Hero = () => {
               >
                 <p className={`hero-description ${hoveredElement === 'description' ? 'hovered' : ''}`}>
                   Experience the finest flavors of India with our signature Pav Bhaji, 
-                  crispy Dosas, spicy Manchurian, and wood-fired Pizzas.
+                  crispy Dosas, spicy Manchurian, and Pizzas.
                 </p>
 
                 {/* Signature Dishes */}

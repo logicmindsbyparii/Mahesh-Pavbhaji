@@ -10,7 +10,7 @@ const About = () => {
     {
       year: "1976",
       title: "Humble Beginnings",
-      desc: "Sh.Mahesh Agarwal begins with a humble pav bhaji cart in front of the swimming pool with a passion for serving delicious, honest food.",
+      desc: "Sh. Mahesh Agarwal begins with a humble pav bhaji cart in front of the swimming pool with a passion for serving delicious, honest food.",
     },
     {
       year: "1995",
@@ -30,7 +30,7 @@ const About = () => {
     {
       year: "Today",
       title: "Carrying the Legacy",
-      desc: "Vishal, Ravi, and Yogesh Agarwal lead the brand as co-founders, representing the second and third generations carrying forward the legacy.",
+      desc: "Yogesh Agarwal, Ravi, and Vishal lead the brand as co-founders, representing the second and third generations carrying forward the legacy.",
     }
   ];
 
@@ -185,7 +185,7 @@ const About = () => {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="content-text"
             >
-              In <span className="highlight">1976</span>, Mahesh Pav Bhaji began with a humble pav bhaji cart in front of the swimming pool, started by Mahesh Agarwal with a passion for serving delicious, honest food. What began as a small food cart soon became a name that generations of Surat came to love.
+              In <span className="highlight">1976</span>, Mahesh Pav Bhaji began with a humble pav bhaji cart in front of the swimming pool, started by Sh. Mahesh Agarwal with a passion for serving delicious, honest food. What began as a small food cart soon became a name that generations of Surat came to love.
             </motion.p>
             
             <motion.p 

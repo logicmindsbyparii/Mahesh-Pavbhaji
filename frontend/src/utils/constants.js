@@ -10,8 +10,8 @@ export const navLinks = [
 
 // Contact Information
 export const contactInfo = {
-  phone: "+91 98765 43210",
-  whatsapp: "+91 98765 43211",
+  phone: "+91 98251 12831",
+  whatsapp: "+91 98251 12831",
   email: "hello@maheshpavbhaji.com",
   address: "123 Food Street, Andheri East, Mumbai - 400093",
   hours: "11:00 AM - 11:00 PM (Daily)",

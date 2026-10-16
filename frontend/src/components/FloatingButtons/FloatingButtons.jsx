@@ -29,7 +29,7 @@ const FloatingButtons = () => {
     };
   }, []);
 
-  const phoneNumber = "917666307146"; // Without + and country code
+  const phoneNumber = "919825112831"; // Without + and country code
   const message = "Hi! I'd like to order from Mahesh Pavbhaji";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

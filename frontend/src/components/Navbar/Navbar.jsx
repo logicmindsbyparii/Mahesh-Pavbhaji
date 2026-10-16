@@ -125,7 +125,7 @@ const Navbar = () => {
                 </a>
                 <span className="top-bar-separator">|</span>
                 <a 
-                  href="https://wa.me/919773005851" 
+                  href="https://wa.me/919825112831" 
                   className="top-bar-link"
                   onMouseEnter={() => setHoveredIcon('whatsapp')}
                   onMouseLeave={() => setHoveredIcon(null)}
@@ -441,7 +441,7 @@ const Navbar = () => {
                   <span className="navbar-mobile-action-text">Call Us: +91 98251 12831</span>
                 </motion.a>
                 <motion.a
-                  href="https://wa.me/919773005851"
+                  href="https://wa.me/919825112831"
                   className="navbar-mobile-action"
                   whileHover={{ x: 5 }}
                   onMouseEnter={() => setHoveredIcon('mobile-wa')}

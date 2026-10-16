@@ -36,7 +36,7 @@ const Contact = () => {
 
   const contactInfo = [
     { icon: <FaMapMarkerAlt />, title: "Address", content: "Shop No. 36, Four Point Complex", sub: "VIP Road, Vesu, Surat - 395007", bg: "red" },
-    { icon: <FaPhoneAlt />, title: "Call Us", content: "+91 98251 12831", sub: "+91 97730 05851", bg: "blue" },
+    { icon: <FaPhoneAlt />, title: "Call Us", content: "+91 98251 12831", sub: "11:00 AM - 11:00 PM", bg: "blue" },
     { icon: <FaWhatsapp />, title: "WhatsApp", content: "+91 98251 12831", sub: "Order via WhatsApp", bg: "green" },
   ];
 
