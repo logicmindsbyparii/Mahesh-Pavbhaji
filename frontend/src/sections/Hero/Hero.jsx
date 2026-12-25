@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { FaArrowRight, FaStar, FaUtensils, FaClock, FaLeaf, FaFire, FaPepperHot } from "react-icons/fa";
 import { motion, useMotionValue, useSpring, useTransform, useScroll } from "framer-motion";
 import Lottie from "lottie-react";
-import logo from "../../assets/logos/mpr-logo2-nobg.svg";
+import logo from "../../assets/logos/mpr-logo2-nobg.webp";
 import Magnetic from "../../components/MagneticEffect/Magnetic";
 import "./Hero.css";
 

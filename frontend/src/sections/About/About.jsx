@@ -1,8 +1,8 @@
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { FaUtensils, FaLeaf, FaAward, FaHeart } from "react-icons/fa";
-import aboutImg from "../../assets/images/about-img.jpg";
-import aboutImg2 from "../../assets/images/about-img2.jpg";
+import aboutImg from "../../assets/images/about-img.webp";
+import aboutImg2 from "../../assets/images/about-img2.webp";
 import "./About.css";
 
 const About = () => {
@@ -120,6 +120,7 @@ const About = () => {
                     src={aboutImg}
                     alt="Mahesh Pavbhaji humble beginnings"
                     className="about-img"
+                    loading="lazy"
                   />
                   <div className="image-overlay">
                     <span className="image-caption">Established 1976</span>
@@ -152,6 +153,7 @@ const About = () => {
                     src={aboutImg2}
                     alt="Delicious Pav Bhaji"
                     className="about-img"
+                    loading="lazy"
                   />
                   <div className="image-overlay">
                     <span className="image-caption">Generations of Love</span>

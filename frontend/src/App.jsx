@@ -20,17 +20,6 @@ function App() {
     }
     requestAnimationFrame(raf);
 
-    // Preload critical images
-    const preloadImages = [
-      "/src/assets/images/hero-bg.jpg",
-      "/src/assets/logos/mpr-logo.jpg",
-    ];
-
-    preloadImages.forEach((src) => {
-      const img = new Image();
-      img.src = src;
-    });
-
     return () => {
       lenis.destroy();
     };

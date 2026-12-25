@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import "./Menu.css";
 
-import menu1 from "../../assets/menu/menu_01.jpg.jpeg";
-import menu2 from "../../assets/menu/menu_02.jpg.jpeg";
+import menu1 from "../../assets/menu/menu_01.webp";
+import menu2 from "../../assets/menu/menu_02.webp";
 
 const Menu = () => {
   return (
@@ -57,6 +57,9 @@ const Menu = () => {
               src={menu1}
               alt="Menu Page 1"
               className="menu-image"
+              width="1600"
+              height="1131"
+              loading="lazy"
             />
             <div className="menu-card-overlay">
               <span>View Fullscreen</span>
@@ -79,6 +82,9 @@ const Menu = () => {
               src={menu2}
               alt="Menu Page 2"
               className="menu-image"
+              width="1600"
+              height="1131"
+              loading="lazy"
             />
             <div className="menu-card-overlay">
               <span>View Fullscreen</span>

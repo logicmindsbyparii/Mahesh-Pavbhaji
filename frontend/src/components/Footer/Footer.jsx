@@ -5,7 +5,7 @@ import {
   FaClock, FaInstagram, FaFacebook, FaTwitter, 
   FaHeart, FaUtensils, FaArrowUp 
 } from "react-icons/fa";
-import logo from "../../assets/logos/mpr-logo.jpg";
+import logo from "../../assets/logos/mpr-logo.webp";
 import "./Footer.css";
 
 const Footer = () => {
@@ -34,7 +34,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: <FaInstagram />, href: "#", color: "instagram" },
-    { icon: <FaFacebook />, href: "#", color: "facebook" },
+    { icon: <FaFacebook />, href: "https://www.facebook.com/maheshpavbhajiadajan/", color: "facebook", target: "_blank", rel: "noopener noreferrer" },
     { icon: <FaTwitter />, href: "#", color: "twitter" },
   ];
 
@@ -112,6 +112,8 @@ const Footer = () => {
                 <motion.a
                   key={index}
                   href={social.href}
+                  target={social.target}
+                  rel={social.rel}
                   whileHover={{ y: -3, scale: 1.1 }}
                   className={`social-link ${social.color}`}
                 >

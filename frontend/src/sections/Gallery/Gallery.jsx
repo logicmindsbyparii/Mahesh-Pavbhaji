@@ -4,19 +4,19 @@ import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import "./Gallery.css";
 
 // Import images directly
-import imgPavBhaji from "../../assets/images/menu/pav_bhaji.png";
-import imgDosa from "../../assets/images/menu/dosa.png";
-import imgChinese from "../../assets/images/menu/chinese.png";
-import imgPizza from "../../assets/images/menu/pizza.png";
-import imgChaat from "../../assets/images/menu/chaat.png";
+import imgPavBhaji from "../../assets/images/menu/pav_bhaji.webp";
+import imgDosa from "../../assets/images/menu/dosa.webp";
+import imgChinese from "../../assets/images/menu/chinese.webp";
+import imgPizza from "../../assets/images/menu/pizza.webp";
+import imgChaat from "../../assets/images/menu/chaat.webp";
 
-import interior1 from "../../assets/gallery/interior-1.png";
-import interior2 from "../../assets/gallery/interior-2.png";
-import interior3 from "../../assets/gallery/interior-3.png";
+import interior1 from "../../assets/gallery/interior-1.webp";
+import interior2 from "../../assets/gallery/interior-2.webp";
+import interior3 from "../../assets/gallery/interior-3.webp";
 
-import event1 from "../../assets/gallery/event-1.png";
-import event2 from "../../assets/gallery/event-2.png";
-import event3 from "../../assets/gallery/event-3.png";
+import event1 from "../../assets/gallery/event-1.webp";
+import event2 from "../../assets/gallery/event-2.webp";
+import event3 from "../../assets/gallery/event-3.webp";
 
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState(null);
