@@ -101,11 +101,11 @@ const Footer = () => {
                   <span>Mahesh</span>
                   <span className="brand-highlight">Pavbhaji</span>
                 </h2>
-                <p className="brand-since">Since 1985 · Pure Veg</p>
+                <p className="brand-since">Since 1976 · Pure Veg</p>
               </div>
             </div>
             <p className="brand-description">
-              Serving the authentic taste of Mumbai since 1985. Our secret blend of spices and fresh ingredients make every bite memorable.
+              Serving the authentic taste of Surat since 1976. Our secret blend of spices and fresh ingredients make every bite memorable.
             </p>
             <div className="social-links">
               {socialLinks.map((social, index) => (
@@ -200,7 +200,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="footer-bottom">
           <p className="copyright">
-            © {new Date().getFullYear()} Mahesh Pavbhaji. All rights reserved. | Made with <FaHeart className="heart-icon" /> in Mumbai
+            © {new Date().getFullYear()} Mahesh Pavbhaji. All rights reserved. | Made with <FaHeart className="heart-icon" /> in Surat
           </p>
           <div className="footer-links-bottom">
             <a href="#" className="bottom-link">Privacy Policy</a>

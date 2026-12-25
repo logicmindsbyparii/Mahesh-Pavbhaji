@@ -4,9 +4,11 @@ import { motion } from "framer-motion";
 import { 
   FaPhoneAlt, FaWhatsapp, 
   FaInstagram, FaFacebook, FaTwitter, 
-  FaStar, FaPaperPlane, FaMapMarkerAlt
+  FaMapMarkerAlt
 } from "react-icons/fa";
 import "./Contact.css";
+
+const WHATSAPP_NUMBER = "919825112831";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -14,7 +16,7 @@ const Contact = () => {
     phone: "",
     message: "",
   });
-  const [formStatus, setFormStatus] = useState("idle"); // idle, loading, success, error
+  const [formStatus, setFormStatus] = useState("idle"); // idle, success
 
   const sectionRef = useRef(null);
 
@@ -24,14 +26,26 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setFormStatus("loading");
-    
-    // Simulate form submission
-    setTimeout(() => {
-      setFormStatus("success");
-      setFormData({ name: "", phone: "", message: "" });
-      setTimeout(() => setFormStatus("idle"), 3000);
-    }, 1500);
+
+    // No backend: open WhatsApp with the enquiry pre-filled for the customer to send
+    const lines = [
+      "Hi! I have an enquiry from the Mahesh Pavbhaji website.",
+      `Name: ${formData.name.trim()}`,
+      formData.phone.trim() && `Phone: ${formData.phone.trim()}`,
+      `Message: ${formData.message.trim()}`,
+    ].filter(Boolean);
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+
+    const popup = window.open(url, "_blank");
+    if (popup) {
+      popup.opener = null;
+    } else {
+      // Popup blocked: open in the same tab instead
+      window.location.href = url;
+    }
+
+    setFormStatus("success");
+    setTimeout(() => setFormStatus("idle"), 5000);
   };
 
   const contactInfo = [
@@ -219,18 +233,15 @@ const Contact = () => {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                disabled={formStatus === "loading"}
                 className={`submit-btn ${formStatus}`}
               >
-                {formStatus === "loading" ? (
-                  "Sending..."
-                ) : formStatus === "success" ? (
+                {formStatus === "success" ? (
                   <>
-                    <FaStar /> Message Sent!
+                    <FaWhatsapp /> Press send in WhatsApp
                   </>
                 ) : (
                   <>
-                    <FaPaperPlane /> Send Message
+                    <FaWhatsapp /> Send on WhatsApp
                   </>
                 )}
               </motion.button>
